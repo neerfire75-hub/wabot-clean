@@ -1,0 +1,10 @@
+{
+  "name": "wabot",
+  "version": "1.0.0",
+  "main": "pair.js",
+  "scripts": { "start": "node pair.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.4",
+    "express": "^5.3.0"
+  }
+}
